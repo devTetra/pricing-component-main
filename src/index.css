@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --color-blue-50: hsl(240, 78%, 98%);
+  --color-gray-650: hsl(233, 13%, 49%);
+  --color-gray-700: hsl(232, 13%, 33%);
+  --color-lilac: hsl(237, 73%, 79%);
+  --color-purple: hsl(238, 63%, 64%);
+}
+
+.background {
+  background-image: url(./assets/bg-top.svg), url(./assets/bg-bottom.svg);
+  background-position:
+    right top,
+    left bottom;
+  background-repeat: no-repeat;
+  background-size: 30%;
+}
+
+.cards {
+  @apply flex flex-col gap-4 rounded bg-white p-7 text-center font-bold text-gray-700 shadow;
+}
+
+.second-card {
+  @apply nth-2:from-lilac nth-2:to-purple nth-2:bg-linear-to-br nth-2:text-white lg:nth-2:py-10;
+}
+
+.details {
+  @apply border-b border-gray-300 pb-4 text-xs;
+}
+
+.cta-btns {
+  @apply hover:text-purple from-lilac to-purple group-nth-2:text-purple mt-4 cursor-pointer rounded border border-transparent bg-linear-to-br py-3 text-xs font-semibold tracking-widest text-white uppercase outline-0 duration-500 group-nth-2:bg-white group-nth-2:bg-none hover:border-gray-700 hover:bg-none group-nth-2:hover:border-white group-nth-2:hover:bg-transparent group-nth-2:hover:text-white;
+}
